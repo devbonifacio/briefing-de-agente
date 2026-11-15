@@ -86,4 +86,4 @@ Ideias, exemplos novos e traduções são bem-vindos! Abra uma issue ou PR.
 
 ## 📄 Licença
 
-MIT. Feito por [BoniDev](https://github.com/devbonifacio).
+MIT. Feito por [Bonifácio](https://github.com/devbonifacio).
