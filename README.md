@@ -1,5 +1,9 @@
 # 🧭 briefing-de-agente
 
+🇧🇷 Português | [🇬🇧 English](README.en.md)
+
+![versão](https://img.shields.io/badge/vers%C3%A3o-1.1.0-blue) ![licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+
 > Uma Agent Skill que faz seu agente de IA **perguntar antes de sair fazendo**.
 
 Sabe quando você pede algo pro agente, ele gera 300 linhas e... não era nada disso? 😅
@@ -30,20 +34,32 @@ Agente: ## Plano ... Posso seguir?
 - **Sempre 3 perguntas**: resultado, limites e critério de pronto.
 - **Opções com padrão recomendado**: responde em 2 segundos, ou diz "decide você".
 - **Plano com suposições e fora do escopo**: os mal-entendidos aparecem antes do código.
-- **Inteligente**: pula o briefing em tarefas triviais.
+- **Inteligente**: pula o briefing em tarefas triviais e não pergunta o que o projeto já responde (mostra como `✔`).
+- **Passos perigosos com ⚠️**: apagar, migration, deploy... ficam marcados no plano.
+- **Entrega conferida**: no fim, checa o resultado contra o critério de "pronto".
+- **Funciona sozinha**: em tarefas agendadas/headless, segue os padrões e para antes de qualquer passo ⚠️.
+- **Fala a sua língua**: o briefing sai no idioma do pedido.
 
 ## 📦 Instalação
 
 ### Claude Code
 
-**Linux / macOS**
+**Jeito rápido (script):**
+```bash
+git clone https://github.com/devbonifacio/briefing-de-agente.git
+cd briefing-de-agente
+./install.sh            # Linux / macOS  (use --projeto para instalar só no projeto atual)
+.\install.ps1           # Windows PowerShell  (use -Projeto)
+```
+
+**Manual, Linux / macOS**
 ```bash
 git clone https://github.com/devbonifacio/briefing-de-agente.git
 mkdir -p ~/.claude/skills
 cp -r briefing-de-agente ~/.claude/skills/
 ```
 
-**Windows (PowerShell)**
+**Manual, Windows (PowerShell)**
 ```powershell
 git clone https://github.com/devbonifacio/briefing-de-agente.git
 mkdir $HOME\.claude\skills -Force
@@ -76,8 +92,13 @@ briefing-de-agente/
 ├── SKILL.md              # instruções da skill
 ├── docs/
 │   └── demo.png          # print da skill funcionando
-└── references/
-    └── exemplos.md       # briefings bons e ruins
+├── references/
+│   └── exemplos.md       # briefings bons e ruins
+├── evals/
+│   └── casos-de-teste.md # quando deve (e não deve) ativar
+├── install.sh            # instalador Linux / macOS
+├── install.ps1           # instalador Windows
+└── CHANGELOG.md          # histórico de versões
 ```
 
 ## 🤝 Contribuindo
