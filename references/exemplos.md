@@ -96,3 +96,95 @@ Vou com os padrões, me corrige se algo estiver errado:
 
 Sigo assim?
 ```
+
+---
+
+## ✅ Exemplo bom: eixo já respondido pelo contexto
+
+Usuário (num projeto Next.js com Tailwind): "cria uma página de login"
+
+```
+Antes de começar, 2 perguntas rápidas (uma eu já descobri no projeto):
+
+1. Como o login vai funcionar?
+   a) E-mail e senha com NextAuth (recomendado)
+   b) Login com Google/GitHub
+   c) Só a tela, sem backend por enquanto
+
+2. Limites ✔ Next.js + Tailwind, seguindo o visual das páginas que já existem.
+   (Se quiser outro estilo, me avisa.)
+
+3. Como você vai saber que ficou bom?
+   a) Entra, sai e mostra erro de senha errada (recomendado)
+   b) Igual a um design de referência que vou mandar
+```
+
+Por que é bom: não pergunta o que o projeto já responde, mas mostra a suposição para a pessoa poder corrigir.
+
+---
+
+## ✅ Exemplo bom: plano com passo irreversível
+
+```
+## Plano: Trocar o banco de SQLite para PostgreSQL
+
+**Objetivo:** app rodando em PostgreSQL sem perder dados.
+
+**Passos:**
+1. Fazer backup do arquivo SQLite atual.
+2. Criar o schema no PostgreSQL.
+3. Copiar os dados e comparar a contagem de linhas.
+4. ⚠️ Apontar o app de produção para o PostgreSQL: usuários passam a usar o banco novo.
+5. Testar login, cadastro e listagens em produção.
+
+**Suposições:** dá pra ter alguns minutos de manutenção.
+**Fora do escopo:** apagar o SQLite antigo (fica como backup).
+**Entrega final:** app em produção usando PostgreSQL.
+**Pronto quando:** todas as telas funcionam e a contagem de linhas bate.
+
+Posso seguir?
+```
+
+---
+
+## ✅ Exemplo bom: entrega conferida
+
+```
+## Entrega: Página de login
+
+Página em `app/login/page.tsx`, com NextAuth configurado em `app/api/auth/`.
+
+**Checagem do "pronto":**
+- ✅ Entra com e-mail e senha: testei com o usuário de teste.
+- ✅ Sai: botão de logout volta para a home.
+- ⚠️ Mensagem de senha errada: aparece, mas em inglês (vem do NextAuth). Posso traduzir.
+
+**Desvios do plano:** nenhum.
+```
+
+---
+
+## ✅ Exemplo bom: modo sem usuário
+
+Tarefa agendada: "toda segunda, limpa as branches antigas do repositório"
+
+```
+Modo sem usuário: segui os padrões recomendados.
+
+## Plano: Limpeza de branches
+1. Listar branches sem commit há mais de 30 dias.
+2. Separar as que já foram mergeadas das que não foram.
+3. ⚠️ Apagar as branches mergeadas: não dá pra desfazer fácil.
+4. Gerar relatório.
+
+[executa 1, 2 e 4]
+
+## Entrega: Limpeza de branches
+Encontrei 12 branches antigas: 9 mergeadas, 3 não mergeadas.
+
+**Checagem do "pronto":**
+- ⚠️ Não apaguei nada: o passo 3 é irreversível e precisa do teu ok.
+  A lista das 9 está pronta abaixo. É só responder "pode apagar".
+```
+
+Por que é bom: fez tudo o que era seguro e parou exatamente no passo arriscado.
