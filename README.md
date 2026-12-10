@@ -12,9 +12,9 @@ Essa skill resolve isso: antes de uma tarefa grande ou ambígua, o agente faz **
 
 ## 📸 Na prática
 
-A skill rodando no Claude Code, alinhando uma tarefa antes de mexer nos arquivos:
+A skill no Claude Code: pergunta (com ✔ no que já descobriu), monta o plano (com ⚠️ no passo arriscado) e transforma em tarefas:
 
-![Briefing de agente no Claude Code](docs/demo.png)
+![Briefing de agente no Claude Code](docs/demo.gif)
 
 ## ✨ Como funciona
 
@@ -91,7 +91,8 @@ ou simplesmente: *"faz um briefing antes"*.
 briefing-de-agente/
 ├── SKILL.md              # instruções da skill
 ├── docs/
-│   └── demo.png          # print da skill funcionando
+│   ├── demo.gif          # a skill funcionando (animado)
+│   └── demo.png          # print da v1.0
 ├── references/
 │   └── exemplos.md       # briefings bons e ruins
 ├── evals/

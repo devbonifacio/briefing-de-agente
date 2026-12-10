@@ -13,6 +13,7 @@
 - Casos de teste em `evals/casos-de-teste.md`.
 - Scripts de instalação `install.sh` e `install.ps1`.
 - Novos exemplos em `references/exemplos.md`.
+- GIF demo (`docs/demo.gif`) mostrando ✔, ⚠️ e o plano virando tarefas.
 
 ## [1.0.0] - 2026-11-15
 

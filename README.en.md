@@ -15,7 +15,7 @@ you write in**. Ask in English, get an English briefing.
 
 ## 📸 In action
 
-![Agent briefing in Claude Code](docs/demo.png)
+![Agent briefing in Claude Code](docs/demo.gif)
 
 ## ✨ How it works
 
